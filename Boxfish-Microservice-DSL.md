@@ -1,0 +1,2 @@
+# Domain Specific Language
+Based on some standards that we have to repeat way too often when creating microservices, we have develop a DSL that gives us an abstraction level for defining them, having assured that their implementation will follow some of what we believe are the best standards.
